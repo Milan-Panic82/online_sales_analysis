@@ -16,11 +16,11 @@ def main():
     manager = ProductManager()
 
     # Dodavanje proizvoljnih proizvoda
-    manager.add_product(Product("Laptop", 89990, 5))
+    manager.add_product(Product("Masina za pranje", 89990, 5))
     manager.add_product(Product("Mis", 1500, 25))
     manager.add_product(Product("Tastatura", 4500, 15))
-    manager.add_product(Product("Monitor", 25000, 8))
-    manager.add_product(Product("Slusalice", 3500, 30))
+    manager.add_product(Product("Tablet", 25000, 8))
+    manager.add_product(Product("Toster", 3500, 30))
 
     # Prikaz proizvoda i ukupne vrednosti inventara
     manager.display_all_products()
