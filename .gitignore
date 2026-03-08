@@ -1,0 +1,10 @@
+# Poverljivi podaci - API ključevi i kredencijali
+config.json
+
+# Snimci ekrana
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+screenshots/
