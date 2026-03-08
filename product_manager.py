@@ -21,6 +21,15 @@ class ProductManager:
         """
         self.products.append(product)
 
+# Dodavanje metode za uklanjanje proizvoda po imenu
+def remove_product_by_name(self, name: str) -> bool:
+    """Uklanja proizvod iz liste prema imenu."""
+    for i, product in enumerate(self.products):
+        if product.name == name:
+            self.products.pop(i)
+            return True
+    return False
+
     def display_all_products(self) -> None:
         """Prikazuje sve dostupne proizvode."""
         if not self.products:
